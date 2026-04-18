@@ -1,0 +1,103 @@
+{
+  "title": "마지막 관문",
+  "canvas_width": 900,
+  "panels": [
+    {
+      "panel_id": 1,
+      "shot": "wide establishing shot",
+      "camera": "slight low angle, looking into a collapsed dungeon entrance",
+      "subject": "Junho crawling out of rubble, bleeding, broken dagger in one hand, three dead hunter teammates scattered around",
+      "pose": "on his knees and one arm, dragging himself forward, gasping",
+      "setting": "collapsed stone dungeon entrance, dust in air, red mist seeping from deeper tunnel, distant low growl, cracked weapons on the ground",
+      "mood": "grim, hopeless, aftermath of a massacre",
+      "dialog": [],
+      "sfx": [],
+      "size": {"width": 900, "height": 1100}
+    },
+    {
+      "panel_id": 2,
+      "shot": "medium close-up",
+      "camera": "eye-level, slight three-quarter angle on Junho's face",
+      "subject": "Junho's face smeared with blood and sweat, eyes cast down, a broken dagger in his trembling hand",
+      "pose": "kneeling, head slightly lowered, one hand limp at his side",
+      "setting": "dark dungeon floor, faint blue ambient from cracks in the wall behind him, dust particles",
+      "mood": "despair, resignation, silent acceptance of death",
+      "dialog": [
+        {"type": "thought", "text": "…이렇게 끝인가."}
+      ],
+      "sfx": [],
+      "size": {"width": 900, "height": 1000}
+    },
+    {
+      "panel_id": 3,
+      "shot": "low angle medium-wide",
+      "camera": "very low angle behind Junho, framing the huge silhouette rising above him",
+      "subject": "colossal goblin-lord silhouette with two glowing red eyes looms over Junho, who looks up",
+      "pose": "Junho kneeling, head tilted up, one arm raised weakly in front of his face",
+      "setting": "vast dark tunnel interior, red haze behind the monster, pillars of broken stone, scattered dust",
+      "mood": "overwhelming dread, predator vs prey, final moment",
+      "dialog": [],
+      "sfx": [
+        {"text": "쿠웅", "style": "heavy impact"},
+        {"text": "쿠웅", "style": "heavy impact"}
+      ],
+      "size": {"width": 900, "height": 1150}
+    },
+    {
+      "panel_id": 4,
+      "shot": "extreme close-up",
+      "camera": "eye-level, centered on Junho's right eye",
+      "subject": "Junho's wide-open eye, iris reflecting a rectangular blue holographic window with glyphs",
+      "pose": "eye wide, pupil dilated, reflection sharp and clear",
+      "setting": "only the eye and a thin sliver of his dirt-streaked skin visible, rest is near-black",
+      "mood": "awe, turning point, destiny shifting",
+      "dialog": [
+        {"type": "system", "text": "[각성 조건 충족]"}
+      ],
+      "sfx": [],
+      "size": {"width": 900, "height": 900}
+    },
+    {
+      "panel_id": 5,
+      "shot": "full shot",
+      "camera": "front-on, slightly dynamic tilt, centered on Junho",
+      "subject": "Junho on his knees, but head thrown back as a massive volumetric blue aura erupts around him",
+      "pose": "arms outstretched, head back, hair lifting, fabric whipping, broken dagger hovering and reconstructing into a matte-black rune dagger",
+      "setting": "dust and debris swirling outward, cracks in the stone floor glowing blue, embers of energy, everything else dark",
+      "mood": "awakening, explosive transformation, overwhelming power",
+      "dialog": [],
+      "sfx": [
+        {"text": "콰아앙", "style": "explosion"}
+      ],
+      "size": {"width": 900, "height": 1200}
+    },
+    {
+      "panel_id": 6,
+      "shot": "dynamic action shot",
+      "camera": "sweeping diagonal, motion implied with speed lines and afterimage (still image)",
+      "subject": "Junho mid-air, twisting, black rune dagger raised, blue afterimage trailing behind, racing toward the goblin-lord silhouette",
+      "pose": "body coiled, dagger drawn back for a strike, face fierce and focused",
+      "setting": "tunnel interior with streaks of blue light, dust trails, monster silhouette bottom-right of frame",
+      "mood": "counterattack, defiance, rebirth",
+      "dialog": [
+        {"type": "speech", "text": "…이제부터다."}
+      ],
+      "sfx": [],
+      "size": {"width": 900, "height": 1100}
+    },
+    {
+      "panel_id": 7,
+      "shot": "wide, back view",
+      "camera": "behind Junho, framing him standing small against the dungeon entrance",
+      "subject": "Junho seen from behind, shoulders rising with slow breath, holding black rune dagger, a fallen giant hand of the boss on the ground ahead of him",
+      "pose": "standing, back to camera, slightly hunched but alive",
+      "setting": "collapsed dungeon entrance, faint dawn light outside, remnants of battle, calm after the storm",
+      "mood": "aftermath, resolve, new beginning",
+      "dialog": [
+        {"type": "system", "text": "[레벨 1 → 레벨 7]"}
+      ],
+      "sfx": [],
+      "size": {"width": 900, "height": 1100}
+    }
+  ]
+}

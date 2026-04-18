@@ -1,0 +1,15 @@
+Korean manhwa vertical webtoon art style.
+Dark urban fantasy / hunter-genre mood.
+Painterly digital rendering with strong cel-shading hybrid.
+Very high contrast chiaroscuro lighting; deep shadows and crisp highlights.
+Volumetric electric-blue magical aura and dust particles where relevant.
+Desaturated palette (cool grays, charcoal, muted browns) with pops of electric blue and occasional blood red.
+Cinematic wide color grading, subtle chromatic aberration on bright edges.
+Sharp inked linework over painted render; semi-realistic anatomy (not chibi, not fully photorealistic).
+Detailed fabric rendering, dust and ember particulates, faint lens flare on magic sources.
+Moody atmosphere, dramatic rim lighting.
+Composition: cinematic, strong negative space, clear silhouette reading.
+ABSOLUTE RULES:
+- NO text, NO letters, NO glyphs, NO numbers anywhere in the image.
+- NO speech bubbles, NO captions, NO watermarks, NO signatures, NO UI panels with readable text.
+- Only pure illustration. Any writing will be added later by an external compositor.

@@ -1,0 +1,14 @@
+.env
+*.env.local
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+output/
+tmp/
+*.mp4
+*.png
+*.jpg
+.DS_Store
+.claude/settings.local.json
